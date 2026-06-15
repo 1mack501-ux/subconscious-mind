@@ -1,0 +1,13 @@
+.F
+======================================================================
+FAIL: test_segment_scenes (__main__.TestVideoPipeline.test_segment_scenes)
+----------------------------------------------------------------------
+Traceback (most recent call last):
+  File "/home/agent-ai-integration-engineer/subconscious-mind/backend/tests/test_pipeline.py", line 20, in test_segment_scenes
+    self.assertEqual(len(scenes), 2)
+AssertionError: 1 != 2
+
+----------------------------------------------------------------------
+Ran 2 tests in 0.001s
+
+FAILED (failures=1)
